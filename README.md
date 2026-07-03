@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a Data Analyst and aspiring Data Scientist skilled in Power BI,Excel,SQL,and Python.
+I am a Data Analyst and aspiring Data Scientist skilled in Power BI,AIML,Excel,SQL,and Python.
 
 
 ## 🌐 Socials:
